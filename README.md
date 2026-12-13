@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Mall Escape — Databases Enhancement (CS 499 Capstone)
 
 This repository contains the **Databases** milestone enhancement of the *Mall Escape* text adventure game, transitioning the original hardcoded Python terminal prototype into a database-backed application with persistent player state, world progression, and multi-user data isolation.
@@ -14,3 +15,6 @@ Requires Python 3 and the project dependencies listed in `requirements.txt`:
 1. **Install dependencies:**
    ```powershell
    pip install -r requirements.txt
+=======
+# MallEscape-Databases-Enhancement
+>>>>>>> 69d0b07a537aef05bf6dd97fd7432ad5409971c9
